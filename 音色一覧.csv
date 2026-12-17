@@ -1,0 +1,86 @@
+﻿音色番号,グループ,音色の役割,REAPERのトラック番号,REAPERとMIDIのトラック名,初回発音（秒）,対応パート・周波数帯,MIDIポート（0始まり）,チャンネル,ノート数,音色制御,Synth1形式,VST2形式
+001,キック,キックの低い胴鳴り,2,01A  Sub Rotor,5.557,01_Rave_Kick,0,1,548,CC7 / Pitch bend,001.sy1,001 - 01A Sub Rotor.fxp
+002,キック,キックの短い打音,3,01B  Rotor Attack,5.554,01_Rave_Kick,0,2,548,CC7 / Pitch bend,002.sy1,002 - 01B Rotor Attack.fxp
+003,キック,アナログキックの下降音,4,02A  Piston,5.555,02_Analog_Kick,0,3,548,CC7 / Pitch bend,003.sy1,003 - 02A Piston.fxp
+004,キック,アナログキックの打音,5,02B  Contact,5.555,02_Analog_Kick,0,4,548,CC7 / Pitch bend,004.sy1,004 - 02B Contact.fxp
+005,スネアとクラップ,スネアの打面,7,03A  Snare Skin,5.239,03_Analog_Snare,0,5,505,CC7,005.sy1,005 - 03A Snare Skin.fxp
+006,スネアとクラップ,スネアの響き線,8,03B  Snare Wire,5.239,03_Analog_Snare,0,6,505,CC7,006.sy1,006 - 03B Snare Wire.fxp
+007,スネアとクラップ,電子スネアのノイズ,9,04A  Chrome Snare,5.240,04_Electric_Snare,0,7,505,CC7,007.sy1,007 - 04A Chrome Snare.fxp
+008,スネアとクラップ,電子スネアの胴鳴り,10,04B  Snare Drum,5.240,04_Electric_Snare,0,8,505,CC7,008.sy1,008 - 04B Snare Drum.fxp
+009,スネアとクラップ,短いクラップ,11,05A  Clap Burst,5.243,05_Clap,0,9,287,CC7,009.sy1,009 - 05A Clap Burst.fxp
+010,スネアとクラップ,クラップの余韻,12,05B  Clap Room,5.252,05_Clap,0,10,287,CC7,010.sy1,010 - 05B Clap Room.fxp
+011,スネアとクラップ,フィルの連打,13,06  Electric Roll,5.398,06_Electric_Fill,0,11,218,CC7,011.sy1,011 - 06 Electric Roll.fxp
+012,ハイハットとシンバル,アナログハット,15,07  Nickel Hat,5.712,07_Analog_Hat,0,12,1266,CC7 / CC10,012.sy1,012 - 07 Nickel Hat.fxp
+013,ハイハットとシンバル,電子ハット,16,08  Foil Hat,5.714,08_Electric_Hat,0,13,534,CC7 / CC10,013.sy1,013 - 08 Foil Hat.fxp
+014,ハイハットとシンバル,オープンハットの広がり,17,09A  Lift,5.712,09_Open_Hat,0,14,503,CC7 / CC10,014.sy1,014 - 09A Lift.fxp
+015,ハイハットとシンバル,クラッシュの広がり,18,10A  Crash Air,5.555,10_Crash,0,15,46,CC7 / CC10,015.sy1,015 - 10A Crash Air.fxp
+016,ハイハットとシンバル,クラッシュの金属音,19,10B  Crash Bell,5.555,10_Crash,0,16,46,CC7,016.sy1,016 - 10B Crash Bell.fxp
+017,メインシンセ,リフの主音,21,11A  Voltage Saw,0.501,11_Fat_Saw_Lead,1,1,293,CC1 / CC7,017.sy1,017 - 11A Voltage Saw.fxp
+018,メインシンセ,リフの歪みと余韻,22,11B  Plasma,0.501,11_Fat_Saw_Lead,1,2,293,CC7,018.sy1,018 - 11B Plasma.fxp
+019,メインシンセ,リフのフィルター変化,23,11C  Ion Sweep,0.501,11_Fat_Saw_Lead,1,3,293,CC1 / CC7,019.sy1,019 - 11C Ion Sweep.fxp
+020,メインシンセ,リフの高い倍音,24,11D  Corona,0.501,11_Fat_Saw_Lead,1,4,293,CC1 / CC7,020.sy1,020 - 11D Corona.fxp
+021,メインシンセ,応答フレーズの主音,25,12A  Arc Response,0.973,12_DistordedSAW,1,5,392,CC1 / CC7,021.sy1,021 - 12A Arc Response.fxp
+022,メインシンセ,応答フレーズのノイズ,26,12B  Glass Noise,0.973,12_DistordedSAW,1,6,392,CC7,022.sy1,022 - 12B Glass Noise.fxp
+023,メインシンセ,応答フレーズの中域,27,12C  Tungsten,0.973,12_DistordedSAW,1,7,392,CC1 / CC7,023.sy1,023 - 12C Tungsten.fxp
+024,メインシンセ,応答フレーズの高域,28,12D  Pulse Glass,0.973,12_DistordedSAW,1,8,392,CC1 / CC7,024.sy1,024 - 12D Pulse Glass.fxp
+025,メインシンセ,左側のノコギリ波,29,13A  Split Saw L,0.503,13_Oct_JP_Saw,1,9,293,CC7,025.sy1,025 - 13A Split Saw L.fxp
+026,メインシンセ,左側リフの倍音,30,13B  Laser L,0.503,13_Oct_JP_Saw,1,10,293,CC1 / CC7,026.sy1,026 - 13B Laser L.fxp
+027,メインシンセ,右側のノコギリ波,31,14A  Split Saw R,0.975,14_Hybrit_Saw,1,11,392,CC7,027.sy1,027 - 14A Split Saw R.fxp
+028,メインシンセ,右側リフの倍音,32,14B  Laser R,0.975,14_Hybrit_Saw,1,12,392,CC1 / CC7,028.sy1,028 - 14B Laser R.fxp
+029,シンセベース,ベースの主音,34,15A  Flux Bass,5.554,15_Fat_JpSaw_Bs,1,13,1049,CC1 / CC7,029.sy1,029 - 15A Flux Bass.fxp
+030,シンセベース,ベースのアタック,35,15B  Bite,5.554,15_Fat_JpSaw_Bs,1,14,1049,CC1 / CC7,030.sy1,030 - 15B Bite.fxp
+031,シンセベース,ベースの共鳴,36,15C  Reso Bass,5.554,15_Fat_JpSaw_Bs,1,15,1049,CC1 / CC7,031.sy1,031 - 15C Reso Bass.fxp
+032,シンセベース,ベースの中高域,37,15D  Formant,5.554,15_Fat_JpSaw_Bs,1,16,1049,CC1 / CC2 / CC7,032.sy1,032 - 15D Formant.fxp
+033,シンセベース,低音の土台,38,16A  Undercurrent,5.554,16_SynthSaw_Bs,2,1,878,CC7,033.sy1,033 - 16A Undercurrent.fxp
+034,シンセベース,低音のフィルター変化,39,16B  Low Sweep,5.554,16_SynthSaw_Bs,2,2,878,CC1 / CC7,034.sy1,034 - 16B Low Sweep.fxp
+035,シンセベース,パルス波ベース,40,17A  Pulse Bass,5.553,17_Acid_Pulse,2,3,1049,CC1 / CC7,035.sy1,035 - 17A Pulse Bass.fxp
+036,シンセベース,パルス波の中域,41,17B  Winding,5.553,17_Acid_Pulse,2,4,1049,CC1 / CC2 / CC7,036.sy1,036 - 17B Winding.fxp
+037,シンセベース,パルス波の高域,42,17C  Reed,5.553,17_Acid_Pulse,2,5,1049,CC1 / CC2 / CC7,037.sy1,037 - 17C Reed.fxp
+038,ソロとコード,間奏ソロの主音,44,18A  Liquid Metal,107.868,18_Acid_Solo,2,6,64,CC1 / CC7,038.sy1,038 - 18A Liquid Metal.fxp
+039,ソロとコード,間奏ソロの歪み,45,18B  Spectrum,107.868,18_Acid_Solo,2,7,64,CC1 / CC7,039.sy1,039 - 18B Spectrum.fxp
+040,ソロとコード,間奏ソロの共鳴,46,18C  Arc Sweep,107.868,18_Acid_Solo,2,8,64,CC1 / CC7,040.sy1,040 - 18C Arc Sweep.fxp
+041,ソロとコード,間奏ソロの倍音,47,18D  Prism,107.868,18_Acid_Solo,2,9,64,CC1 / CC7,041.sy1,041 - 18D Prism.fxp
+042,ソロとコード,間奏ソロの高域,48,18E  Vapour,107.868,18_Acid_Solo,2,10,64,CC1 / CC7,042.sy1,042 - 18E Vapour.fxp
+043,ソロとコード,ストリングスの持続音,49,19A  Horizon,15.651,19_BriteSyn_Strings,2,11,318,CC1 / CC7,043.sy1,043 - 19A Horizon.fxp
+044,ソロとコード,ストリングスの高域,50,19B  Reflection,15.651,19_BriteSyn_Strings,2,12,318,CC1 / CC7,044.sy1,044 - 19B Reflection.fxp
+045,ソロとコード,ブラスの主音,51,20A  Brass Stab,15.655,20_SuperSaw_Brass,2,13,931,CC7,045.sy1,045 - 20A Brass Stab.fxp
+046,ソロとコード,ブラスの共鳴,52,20B  Flash,15.655,20_SuperSaw_Brass,2,14,931,CC1 / CC7,046.sy1,046 - 20B Flash.fxp
+047,ソロとコード,ブラスの高域,53,20C  Brass Sheen,15.655,20_SuperSaw_Brass,2,15,931,CC7,047.sy1,047 - 20C Brass Sheen.fxp
+048,対旋律と高音,対旋律の主音,55,21A  Neon Pulse,35.869,21_JP_Saw_Wave,2,16,318,CC1 / CC7,048.sy1,048 - 21A Neon Pulse.fxp
+049,対旋律と高音,対旋律のアタック,56,21B  Needle,35.869,21_JP_Saw_Wave,3,1,318,CC1 / CC7,049.sy1,049 - 21B Needle.fxp
+050,対旋律と高音,対旋律の共鳴,57,21C  Wire Wave,35.869,21_JP_Saw_Wave,3,2,318,CC1 / CC7,050.sy1,050 - 21C Wire Wave.fxp
+051,対旋律と高音,対旋律の高いノイズ成分,58,21E  Shatter L,35.869,21_JP_Saw_Wave,3,3,318,CC7 / CC10,051.sy1,051 - 21E Shatter L.fxp
+052,対旋律と高音,高音の短い反復音,59,22A  Relay,15.659,22_MG_Sequence,3,4,256,CC7,052.sy1,052 - 22A Relay.fxp
+053,対旋律と高音,反復音の倍音,60,22B  Bell Filter,15.659,22_MG_Sequence,3,5,256,CC1 / CC7,053.sy1,053 - 22B Bell Filter.fxp
+054,対旋律と高音,上声の主音,61,23A  Signal,0.507,23_Saw_Octave,3,6,1007,CC1 / CC7,054.sy1,054 - 23A Signal.fxp
+055,対旋律と高音,上声のアタック,62,23B  Silver Edge,0.507,23_Saw_Octave,3,7,1007,CC7,055.sy1,055 - 23B Silver Edge.fxp
+056,対旋律と高音,重なる和音の分離声部 1,63,23C  Vector L,18.985,23_Saw_Octave,3,8,70,CC1 / CC7,056.sy1,056 - 23C Vector L.fxp
+057,対旋律と高音,重なる和音の分離声部 2,64,23D  Vector R,18.985,23_Saw_Octave,3,9,70,CC1 / CC7,057.sy1,057 - 23D Vector R.fxp
+058,対旋律と高音,重なる和音の分離声部 3,65,23E  Vector Air,18.985,23_Saw_Octave,3,10,32,CC1 / CC7,058.sy1,058 - 23E Vector Air.fxp
+059,対旋律と高音,上声の倍音,66,23F  Halo,0.507,23_Saw_Octave,3,11,1007,CC1 / CC7,059.sy1,059 - 23F Halo.fxp
+060,対旋律と高音,上声の高いノイズ成分,67,23G  Shatter R,0.507,23_Saw_Octave,3,12,1007,CC7 / CC10,060.sy1,060 - 23G Shatter R.fxp
+061,低中域の倍音,倍音　92〜404 Hz　A,69,24A  Body 1,0.636,Brotherhood.mp3,3,13,626,CC7 / CC10 / Pitch bend,061.sy1,061 - 24A Body 1.fxp
+062,低中域の倍音,倍音　92〜404 Hz　B,70,24B  Body 2,1.196,Brotherhood.mp3,3,14,705,CC7 / CC10 / Pitch bend,062.sy1,062 - 24B Body 2.fxp
+063,低中域の倍音,倍音　92〜404 Hz　C,71,24C  Body 3,1.746,Brotherhood.mp3,3,15,551,CC7 / CC10 / Pitch bend,063.sy1,063 - 24C Body 3.fxp
+064,低中域の倍音,"倍音　404〜1,020 Hz　A",72,25A  Reed 1,0.561,Brotherhood.mp3,3,16,962,CC1 / CC7 / CC10 / Pitch bend,064.sy1,064 - 25A Reed 1.fxp
+065,低中域の倍音,"倍音　404〜1,020 Hz　B",73,25B  Reed 2,0.496,Brotherhood.mp3,4,1,954,CC7 / CC10 / Pitch bend,065.sy1,065 - 25B Reed 2.fxp
+066,低中域の倍音,"倍音　404〜1,020 Hz　C",74,25C  Reed 3,0.566,Brotherhood.mp3,4,2,870,CC7 / CC10 / Pitch bend,066.sy1,066 - 25C Reed 3.fxp
+067,低中域の倍音,"倍音　1,020〜1,940 Hz　A",75,26A  Arc 1,0.626,Brotherhood.mp3,4,3,1085,CC1 / CC7 / CC10 / Pitch bend,067.sy1,067 - 26A Arc 1.fxp
+068,低中域の倍音,"倍音　1,020〜1,940 Hz　B",76,26B  Arc 2,0.511,Brotherhood.mp3,4,4,1095,CC1 / CC7 / CC10 / Pitch bend,068.sy1,068 - 26B Arc 2.fxp
+069,低中域の倍音,"倍音　1,020〜1,940 Hz　C",77,26C  Arc 3,0.491,Brotherhood.mp3,4,5,962,CC1 / CC7 / CC10 / Pitch bend,069.sy1,069 - 26C Arc 3.fxp
+070,低中域の倍音,"低中域の共用トラック　92〜1,940 Hz　D",78,26D  Body Flex 1,0.511,Brotherhood.mp3,4,6,663,CC7 / CC10 / Pitch bend,070.sy1,070 - 26D Body Flex 1.fxp
+071,低中域の倍音,"低中域の共用トラック　92〜1,940 Hz　E",79,26E  Body Flex 2,0.696,Brotherhood.mp3,4,7,508,CC7 / CC10 / Pitch bend,071.sy1,071 - 26E Body Flex 2.fxp
+072,高域の倍音,"倍音　1,940〜3,900 Hz　A",81,27A  Edge 1,0.601,Brotherhood.mp3,4,8,1102,CC7 / CC10 / Pitch bend,072.sy1,072 - 27A Edge 1.fxp
+073,高域の倍音,"倍音　1,940〜3,900 Hz　B",82,27B  Edge 2,0.511,Brotherhood.mp3,4,9,1055,CC7 / CC10 / Pitch bend,073.sy1,073 - 27B Edge 2.fxp
+074,高域の倍音,"倍音　1,940〜3,900 Hz　C",83,27C  Edge 3,0.516,Brotherhood.mp3,4,10,968,CC7 / CC10 / Pitch bend,074.sy1,074 - 27C Edge 3.fxp
+075,高域の倍音,"倍音　1,940〜3,900 Hz　D",84,27D  Edge 4,0.491,Brotherhood.mp3,4,11,838,CC1 / CC7 / CC10 / Pitch bend,075.sy1,075 - 27D Edge 4.fxp
+076,高域の倍音,"倍音　3,900〜6,100 Hz　A",85,28A  Flux 1,0.611,Brotherhood.mp3,4,12,640,CC7 / CC10 / Pitch bend,076.sy1,076 - 28A Flux 1.fxp
+077,高域の倍音,"倍音　3,900〜6,100 Hz　B",86,28B  Flux 2,0.591,Brotherhood.mp3,4,13,500,CC7 / CC10 / Pitch bend,077.sy1,077 - 28B Flux 2.fxp
+078,高域の倍音,"倍音　6,100〜8,520 Hz　A",87,29A  Glass 1,0.591,Brotherhood.mp3,4,14,661,CC7 / CC10 / Pitch bend,078.sy1,078 - 29A Glass 1.fxp
+079,高域の倍音,"倍音　6,100〜8,520 Hz　B",88,29B  Glass 2,0.616,Brotherhood.mp3,4,15,697,CC7 / CC10 / Pitch bend,079.sy1,079 - 29B Glass 2.fxp
+080,ノイズ成分,低中域のノイズ成分（左）,90,31A  Haze L,0.502,Brotherhood.mp3,4,16,815,CC1 / CC2 / CC7 / Pitch bend,080.sy1,080 - 31A Haze L.fxp
+081,ノイズ成分,低中域のノイズ成分（右）,91,31B  Haze R,0.502,Brotherhood.mp3,5,1,794,CC1 / CC2 / CC7 / Pitch bend,081.sy1,081 - 31B Haze R.fxp
+082,ノイズ成分,中高域のノイズ成分（左）,92,32A  Friction L,0.502,Brotherhood.mp3,5,2,848,CC1 / CC7 / CC10 / Pitch bend,082.sy1,082 - 32A Friction L.fxp
+083,ノイズ成分,中高域のノイズ成分（右）,93,32B  Friction R,0.522,Brotherhood.mp3,5,3,799,CC1 / CC7 / CC10 / Pitch bend,083.sy1,083 - 32B Friction R.fxp
+084,ノイズ成分,高域のノイズ成分（左）,94,33A  Breeze L,0.529,Brotherhood.mp3,5,4,841,CC1 / CC7 / CC10 / Pitch bend,084.sy1,084 - 33A Breeze L.fxp
+085,ノイズ成分,高域のノイズ成分（右）,95,33B  Breeze R,0.553,Brotherhood.mp3,5,5,1011,CC1 / CC7 / CC10 / Pitch bend,085.sy1,085 - 33B Breeze R.fxp
