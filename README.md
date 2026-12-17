@@ -9,11 +9,11 @@ Synth1 を 85 台使った REAPER プロジェクト、MIDI、音色プリセッ
 
 | パス | 内容 |
 | --- | --- |
-| `project/Big Brother - Hybrid 85 Rev12.rpp` | REAPER プロジェクト（85 台の Synth1 の設定と演奏データ入り） |
-| `midi/Big Brother - Hybrid 85 Rev12.mid` | SMF 形式 1、960 PPQ、86 トラック |
+| `project/Big Brother -Synth1.rpp` | REAPER プロジェクト（85 台の Synth1 の設定と演奏データ入り） |
+| `midi/Big Brother -Synth1.mid` | SMF 形式 1、960 PPQ、86 トラック |
 | `presets/sy1/001.sy1` 〜 `085.sy1` | Synth1 形式の音色 |
 | `presets/fxp/` | 同じ 85 音色の VST2 プリセット（.fxp） |
-| `presets/Brotherhood - Hybrid 85 Rev12.zip` | Synth1 の外部バンク（zipbank）用 |
+| `presets/Big Brother -Synth1.zip` | Synth1 の外部バンク（zipbank）用 |
 | `音色一覧.csv` | 音色番号・役割・トラック・MIDI ポート/チャンネル・使う CC などの一覧 |
 
 3 形式のプリセットはすべて同じ 85 音色です。
@@ -25,7 +25,7 @@ Synth1 を 85 台使った REAPER プロジェクト、MIDI、音色プリセッ
 
 ## 再生方法
 
-`project/Big Brother - Hybrid 85 Rev12.rpp` を REAPER で開き、曲の先頭から再生します。
+`project/Big Brother -Synth1.rpp` を REAPER で開き、曲の先頭から再生します。
 約 0.5 秒後に演奏が始まります。音色はプロジェクトに保存済みなので、プリセットの手動読み込みは不要です。
 
 Synth1 が見つからない場合は、REAPER の「設定」→「プラグイン」→「VST」で Synth1 を置いたフォルダーを再スキャンしてください。
