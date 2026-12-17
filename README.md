@@ -1,7 +1,6 @@
-# Big Brother — Hybrid 85 Rev12（Synth1 伴奏版）
+# Big Brother — Synth1 
 
-Synth1 を 85 台使った伴奏アレンジの REAPER プロジェクト、MIDI、音色プリセット、音色一覧です。
-ガイドメロディは入っていません。
+Synth1 を 85 台使った REAPER プロジェクト、MIDI、音色プリセット、音色一覧です。
 
 - 190 BPM、4/4、約 3 分 22.8 秒
 - 44.1 kHz / 24 bit ステレオ想定（全曲 −14.30 LUFS、最大 −1.06 dBTP）
